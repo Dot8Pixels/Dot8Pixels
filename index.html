@@ -1,541 +1,165 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Napat Sri-ampun — Python Developer</title>
-  <meta name="description" content="Python developer in Thailand specializing in financial systems, data analytics, anomaly detection, and LLM applications. Building investment tooling, data pipelines, and production containers." />
-  <meta name="author" content="Napat Sri-ampun" />
-  <!-- Open Graph -->
-  <meta property="og:title" content="Napat Sri-ampun — Python Developer" />
-  <meta property="og:description" content="Python developer building financial systems, data pipelines, and LLM tooling." />
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f4f3ec" />
+  <meta name="description" content="Napat Sri-ampun is a developer in Thailand who builds useful software across finance, music, data, and AI." />
+  <meta property="og:title" content="Napat Sri-ampun — Curious by default, practical by design" />
+  <meta property="og:description" content="Software, experiments, and tools built by Napat Sri-ampun (Dot8Pixels)." />
   <meta property="og:type" content="website" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet" />
+  <title>Napat Sri-ampun — Dot8Pixels</title>
+  <link rel="canonical" href="https://dot8pixels.github.io/Dot8Pixels/" />
   <link rel="stylesheet" href="styles.css" />
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <!-- ─── Navigation ─────────────────────────────────────── -->
-  <nav class="top-nav" aria-label="Main navigation">
-    <div class="nav-inner">
-      <a href="#" class="nav-brand" aria-label="Dot8Pixels home">
-        <span class="brand-dot" aria-hidden="true">●</span>Dot8Pixels
+  <header class="site-header">
+    <nav class="nav shell" aria-label="Main navigation">
+      <a class="wordmark" href="#top" aria-label="Dot8Pixels home">
+        <span class="wordmark-mark" aria-hidden="true">N</span>
+        <span>napat<span class="wordmark-dot">.</span></span>
       </a>
-      <ul class="nav-links" role="list">
-        <li><a href="#about">About</a></li>
-        <li><a href="#focus">Focus</a></li>
-        <li><a href="#stack">Stack</a></li>
-        <li><a href="#work">Work</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-      <a href="https://drive.google.com/file/d/1Bm0qC20AxjAYl0SgcZEq1VJxNTEhi0GL/view?usp=sharing"
-         class="btn btn-secondary nav-cta"
-         target="_blank"
-         rel="noopener noreferrer">
-        Resume
+      <div class="nav-links">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <a class="nav-github" href="https://github.com/Dot8Pixels" target="_blank" rel="noopener noreferrer">
+        GitHub <span aria-hidden="true">↗</span>
       </a>
-    </div>
-  </nav>
+    </nav>
+  </header>
 
-  <main>
-
-    <!-- ─── Hero ───────────────────────────────────────────── -->
-    <section class="hero" aria-labelledby="hero-heading">
-      <div class="container">
-        <span class="eyebrow">Python · Rust · Financial Systems · LLM</span>
-        <h1 class="display-xl" id="hero-heading">
-          Napat<br />Sri-ampun
-        </h1>
-        <p class="hero-sub">
-          I build systems where correctness and speed both matter —
-          financial data pipelines, investment analytics, anomaly detection,
-          and LLM applications.
-          <span class="mono-inline">Python</span> for domain logic and iteration.
-          <span class="mono-inline">Rust</span> when the machine has to get it right.
+  <main id="main">
+    <section class="hero shell" id="top" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow hero-in">NAPAT SRI-AMPUN <span>/</span> DOT8PIXELS</p>
+        <h1 id="hero-title" class="hero-title hero-in hero-delay-1">Curiosity,<br /><em>made useful.</em></h1>
+        <p class="hero-lede hero-in hero-delay-2">
+          I’m a developer in Thailand. Lately, I’ve been exploring investment-research tools and building software for making and practicing music. I like work that makes its evidence clear, its results reproducible, and its tools pleasant to use.
         </p>
-        <div class="hero-actions">
-          <a href="#contact" class="btn btn-primary">Get in touch</a>
-          <a href="https://github.com/Dot8Pixels"
-             class="btn btn-secondary"
-             target="_blank"
-             rel="noopener noreferrer">GitHub ↗</a>
-          <a href="https://linkedin.com/in/napat-sri-ampun"
-             class="btn btn-secondary"
-             target="_blank"
-             rel="noopener noreferrer">LinkedIn ↗</a>
+        <div class="hero-actions hero-in hero-delay-3">
+          <a class="button button-primary" href="#work">Explore selected work <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="mailto:napatsriz@gmail.com">Say hello <span aria-hidden="true">↗</span></a>
         </div>
-        <dl class="hero-meta">
-          <div class="hero-meta-item">
-            <dt class="meta-label">Location</dt>
-            <dd class="meta-value">Thailand</dd>
-          </div>
-          <div class="hero-meta-item">
-            <dt class="meta-label">Focus</dt>
-            <dd class="meta-value">Finance · Data · LLM</dd>
-          </div>
-          <div class="hero-meta-item">
-            <dt class="meta-label">Repositories</dt>
-            <dd class="meta-value">49+ public</dd>
-          </div>
-          <div class="hero-meta-item">
-            <dt class="meta-label">Available</dt>
-            <dd class="meta-value meta-available">Open to work</dd>
-          </div>
-        </dl>
+        <p class="hero-status"><span class="status-dot" aria-hidden="true"></span> Based in Thailand <span class="status-divider">·</span> Open to work</p>
+      </div>
+
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-topline"><span>AN IDEA, THEN A TOOL</span><span>01 — ∞</span></div>
+        <div class="art-block art-block-question"><span>01</span><strong>Notice<br />a problem.</strong><b>?</b></div>
+        <div class="art-connector"><span></span><i>↓</i><span></span></div>
+        <div class="art-block art-block-build"><span>02</span><strong>Make<br />a first version.</strong><b>↗</b></div>
+        <div class="art-connector"><span></span><i>↓</i><span></span></div>
+        <div class="art-block art-block-useful"><span>03</span><strong>Make it<br />useful.</strong><b>✳</b></div>
+        <div class="art-caption">A small loop I come back to.</div>
       </div>
     </section>
 
-    <!-- ─── About ──────────────────────────────────────────── -->
-    <section class="section" id="about" aria-labelledby="about-heading">
-      <div class="container">
-        <div class="about-grid">
-          <div class="about-text" data-reveal>
-            <span class="eyebrow">About</span>
-            <h2 class="display-md section-heading" id="about-heading">
-              Engineered for<br />the hard problems.
-            </h2>
-            <p class="body-lg ink-muted">
-              I'm a Python developer based in Thailand, focused on the intersection
-              of financial systems, data engineering, and applied machine learning. I build
-              tools that analysts and engineers actually rely on — investment analyzers,
-              production data pipelines, and anomaly detection systems.
-            </p>
-            <p class="body-sm ink-muted about-p2">
-              Alongside applied work, I've been systematically deepening Rust proficiency
-              — from building a text editor and screen recorder from scratch to completing
-              Rustlings and Advent of Code. I believe correctness-first languages change
-              how you reason about every codebase, not just the ones written in them.
-            </p>
-          </div>
-          <div class="about-stats" data-reveal data-reveal-delay="2">
-            <div class="stat-card card">
-              <span class="stat-number" data-count="49" data-count-suffix="+">49+</span>
-              <span class="stat-label">Public repos</span>
-            </div>
-            <div class="stat-card card">
-              <span class="stat-number">Python<br />&amp; Rust</span>
-              <span class="stat-label">Primary languages</span>
-            </div>
-            <div class="stat-card card">
-              <span class="stat-number">Finance<br />+ LLM</span>
-              <span class="stat-label">Current domain focus</span>
-            </div>
-            <div class="stat-card card">
-              <span class="stat-number">Data<br />pipelines</span>
-              <span class="stat-label">Core expertise</span>
-            </div>
-          </div>
+    <section class="work section shell" id="work" aria-labelledby="work-title">
+      <div class="section-heading" data-reveal>
+        <p class="eyebrow">A FEW THINGS I’VE MADE</p>
+        <h2 id="work-title">Different problems.<br /><em>Same curiosity.</em></h2>
+        <p class="section-intro">My newest interests are investment research and music tools. These public projects show some of the questions I keep coming back to.</p>
+      </div>
+
+      <div class="project-grid">
+        <a class="project-card project-blue" href="https://github.com/Dot8Pixels/fret-note" target="_blank" rel="noopener noreferrer" data-reveal>
+          <div class="project-meta"><span>01 / CREATIVE TOOL</span><span class="project-arrow" aria-hidden="true">↗</span></div>
+          <h3>FretNote</h3>
+          <p>A local-first guitar tablature editor. Write songs, align chords and lyrics, practice with a metronome, and export a clean PDF.</p>
+          <div class="project-tags"><span>JavaScript</span><span>Rust</span><span>Music</span></div>
+        </a>
+
+        <a class="project-card project-yellow" href="https://github.com/Dot8Pixels/singing_trainer" target="_blank" rel="noopener noreferrer" data-reveal>
+          <div class="project-meta"><span>02 / MUSIC &amp; LEARNING</span><span class="project-arrow" aria-hidden="true">↗</span></div>
+          <h3>Vocaline</h3>
+          <p>A singing-practice tool with real-time pitch feedback, section looping, and prepared songs for offline practice.</p>
+          <div class="project-tags"><span>JavaScript</span><span>Audio</span><span>Offline-first</span></div>
+        </a>
+
+        <a class="project-card project-coral" href="https://github.com/Dot8Pixels/second-brain" target="_blank" rel="noopener noreferrer" data-reveal>
+          <div class="project-meta"><span>03 / PERSONAL KNOWLEDGE</span><span class="project-arrow" aria-hidden="true">↗</span></div>
+          <h3>Second Brain</h3>
+          <p>A personal wiki maintained by an LLM: source material becomes connected notes and reusable knowledge that grows over time.</p>
+          <div class="project-tags"><span>LLMs</span><span>Knowledge systems</span><span>Markdown</span></div>
+        </a>
+
+        <a class="project-card project-green" href="https://github.com/Dot8Pixels/poc-anomaly-detection" target="_blank" rel="noopener noreferrer" data-reveal>
+          <div class="project-meta"><span>04 / FINANCIAL DATA</span><span class="project-arrow" aria-hidden="true">↗</span></div>
+          <h3>Heartbeat Monitor</h3>
+          <p>An anomaly detector for financial data streams that learns normal publication patterns and flags when a feed goes quiet or slows down.</p>
+          <div class="project-tags"><span>Python</span><span>Machine learning</span><span>Finance</span></div>
+        </a>
+      </div>
+      <p class="work-note" data-reveal>There are learning experiments across my repositories too; I’ve kept this short list focused on projects that help explain my interests.</p>
+    </section>
+
+    <section class="about section" id="about" aria-labelledby="about-title">
+      <div class="shell about-layout">
+        <div class="about-heading" data-reveal>
+          <p class="eyebrow">A LITTLE ABOUT HOW I THINK</p>
+          <h2 id="about-title">I like software<br />with a <em>reason to exist.</em></h2>
+        </div>
+        <div class="about-copy" data-reveal>
+          <p class="about-lede">I’m drawn to work where good reasoning and a good experience have to meet.</p>
+          <p>In investment research, that means sources I can trace, calculations I can reproduce, and uncertainty I don’t pretend away. In music software, it means making creative practice feel more approachable. Different domains, same instinct: understand the real problem before adding more technology.</p>
+          <p>My repositories also show how I learn: by building complete, useful experiments across data, AI, and systems programming—not by collecting a list of tools.</p>
+          <div class="tool-line"><span class="tool-label">TOOLS I REACH FOR</span><span>Python <i>·</i> JavaScript <i>·</i> Rust <i>·</i> Docker <i>·</i> data &amp; ML <i>·</i> LLMs</span></div>
         </div>
       </div>
     </section>
 
-    <!-- ─── Focus ──────────────────────────────────────────── -->
-    <section class="section" id="focus" aria-labelledby="focus-heading">
-      <div class="container">
-        <span class="eyebrow" data-reveal>Focus</span>
-        <h2 class="display-md section-heading" id="focus-heading" data-reveal data-reveal-delay="1">
-          What I build.
-        </h2>
-        <div class="focus-grid">
-          <article class="card focus-card" data-reveal data-reveal-delay="1">
-            <div class="focus-icon" aria-hidden="true">
-              <span class="mono-symbol">⟨$⟩</span>
-            </div>
-            <h3 class="card-title">Financial Systems</h3>
-            <p class="body-sm ink-muted">
-              Investment analyzers, portfolio evaluators, and financial data pipelines
-              built with Python and Streamlit. Domain logic stays readable;
-              performance-critical paths move to Rust.
-            </p>
-          </article>
-          <article class="card focus-card" data-reveal data-reveal-delay="2">
-            <div class="focus-icon" aria-hidden="true">
-              <span class="mono-symbol">∿</span>
-            </div>
-            <h3 class="card-title">Anomaly Detection</h3>
-            <p class="body-sm ink-muted">
-              ML-backed statistical anomaly detection for financial data streams.
-              Proof-of-concept to production using pandas, scikit-learn,
-              and containerized deployment patterns.
-            </p>
-          </article>
-          <article class="card focus-card" data-reveal data-reveal-delay="3">
-            <div class="focus-icon" aria-hidden="true">
-              <span class="mono-symbol">◈</span>
-            </div>
-            <h3 class="card-title">LLM Applications</h3>
-            <p class="body-sm ink-muted">
-              Building RAG-based knowledge systems and agentic workflows —
-              starting from Karpathy's LLM foundations and extending into
-              production-ready container patterns.
-            </p>
-          </article>
-          <article class="card focus-card" data-reveal data-reveal-delay="4">
-            <div class="focus-icon" aria-hidden="true">
-              <span class="mono-symbol">⬡</span>
-            </div>
-            <h3 class="card-title">Systems &amp; Tooling</h3>
-            <p class="body-sm ink-muted">
-              Remote debugging across container boundaries, sidecar architecture,
-              devcontainer setups, and Python packaging via Rust.
-              Preference for tools that compose.
-            </p>
-          </article>
-          <article class="card focus-card" data-reveal data-reveal-delay="5">
-            <div class="focus-icon" aria-hidden="true">
-              <span class="mono-symbol">⚙</span>
-            </div>
-            <h3 class="card-title">Rust Engineering</h3>
-            <p class="body-sm ink-muted">
-              Systematic Rust mastery — screen recorder, text editor, Rustlings,
-              Advent of Code, and a full backend course. Applying ownership semantics
-              to solve problems Python cannot.
-            </p>
-          </article>
-          <article class="card focus-card" data-reveal data-reveal-delay="6">
-            <div class="focus-icon" aria-hidden="true">
-              <span class="mono-symbol">⤳</span>
-            </div>
-            <h3 class="card-title">Data Analytics</h3>
-            <p class="body-sm ink-muted">
-              Bootcamp-level data science to production analytics — investment research,
-              document clustering, and Jupyter-based exploratory analysis across
-              financial and business datasets.
-            </p>
-          </article>
+    <section class="contact section shell" id="contact" aria-labelledby="contact-title">
+      <div class="contact-panel" data-reveal>
+        <div>
+          <p class="eyebrow">HAVE A GOOD PROBLEM?</p>
+          <h2 id="contact-title">Let’s make<br /><em>something useful.</em></h2>
         </div>
-      </div>
-    </section>
-
-    <!-- ─── Stack ──────────────────────────────────────────── -->
-    <section class="section" id="stack" aria-labelledby="stack-heading">
-      <div class="container">
-        <span class="eyebrow" data-reveal>Stack</span>
-        <h2 class="display-md section-heading" id="stack-heading" data-reveal data-reveal-delay="1">
-          Extracted from 49 repositories.
-        </h2>
-        <div class="stack-table">
-          <div class="stack-row" data-reveal data-reveal-delay="1">
-            <span class="stack-label">Languages</span>
-            <div class="chip-group">
-              <span class="chip">Python</span>
-              <span class="chip">Rust</span>
-              <span class="chip">C</span>
-              <span class="chip">JavaScript</span>
-              <span class="chip">HTML / CSS</span>
-            </div>
-          </div>
-          <div class="stack-row" data-reveal data-reveal-delay="2">
-            <span class="stack-label">Data &amp; ML</span>
-            <div class="chip-group">
-              <span class="chip">pandas</span>
-              <span class="chip">scikit-learn</span>
-              <span class="chip">NumPy</span>
-              <span class="chip">Matplotlib</span>
-              <span class="chip">seaborn</span>
-              <span class="chip">Jupyter</span>
-            </div>
-          </div>
-          <div class="stack-row" data-reveal data-reveal-delay="3">
-            <span class="stack-label">LLM / AI</span>
-            <div class="chip-group">
-              <span class="chip">RAG</span>
-              <span class="chip">LLM APIs</span>
-              <span class="chip">Agentic workflows</span>
-            </div>
-          </div>
-          <div class="stack-row" data-reveal data-reveal-delay="4">
-            <span class="stack-label">Infrastructure</span>
-            <div class="chip-group">
-              <span class="chip">Docker</span>
-              <span class="chip">Docker Compose</span>
-              <span class="chip">devcontainer</span>
-              <span class="chip">Linux</span>
-              <span class="chip">Git</span>
-            </div>
-          </div>
-          <div class="stack-row" data-reveal data-reveal-delay="5">
-            <span class="stack-label">Applications</span>
-            <div class="chip-group">
-              <span class="chip">Streamlit</span>
-              <span class="chip">Selenium</span>
-              <span class="chip">LINE Bot</span>
-              <span class="chip">LINE LIFF</span>
-              <span class="chip">Node.js</span>
-            </div>
-          </div>
-          <div class="stack-row" data-reveal data-reveal-delay="6">
-            <span class="stack-label">Tooling</span>
-            <div class="chip-group">
-              <span class="chip">uv</span>
-              <span class="chip">ruff</span>
-              <span class="chip">VS Code</span>
-              <span class="chip">Postman</span>
-              <span class="chip">Cargo</span>
-            </div>
+        <div class="contact-side">
+          <p>I’m open to work and conversations about software, data, creative tools, and AI. I’m based in Thailand (UTC+7) and happy to collaborate across time zones.</p>
+          <a class="button button-light" href="mailto:napatsriz@gmail.com">napatsriz@gmail.com <span aria-hidden="true">↗</span></a>
+          <div class="contact-links">
+            <a href="https://linkedin.com/in/napat-sri-ampun" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            <a href="https://drive.google.com/file/d/1Bm0qC20AxjAYl0SgcZEq1VJxNTEhi0GL/view?usp=sharing" target="_blank" rel="noopener noreferrer">Resume ↗</a>
+            <a href="https://github.com/Dot8Pixels" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
           </div>
         </div>
       </div>
     </section>
-
-    <!-- ─── Work ───────────────────────────────────────────── -->
-    <section class="section" id="work" aria-labelledby="work-heading">
-      <div class="container">
-        <div class="work-header" data-reveal>
-          <div>
-            <span class="eyebrow">Latest Activity</span>
-            <h2 class="display-md section-heading" id="work-heading">
-              Top 5 recent repositories.
-            </h2>
-          </div>
-          <span class="live-badge" aria-label="Content auto-updates from GitHub">
-            <span class="live-dot" aria-hidden="true"></span>live from GitHub
-          </span>
-        </div>
-        <div class="work-grid" id="github-repos" aria-live="polite" aria-label="Recent GitHub repositories">
-          <!-- Skeleton placeholders -->
-          <div class="project-card skeleton" aria-hidden="true">
-            <div class="skel-line skel-short"></div>
-            <div class="skel-line skel-long"></div>
-            <div class="skel-line skel-mid"></div>
-          </div>
-          <div class="project-card skeleton" aria-hidden="true">
-            <div class="skel-line skel-short"></div>
-            <div class="skel-line skel-long"></div>
-            <div class="skel-line skel-mid"></div>
-          </div>
-          <div class="project-card skeleton" aria-hidden="true">
-            <div class="skel-line skel-short"></div>
-            <div class="skel-line skel-long"></div>
-            <div class="skel-line skel-mid"></div>
-          </div>
-          <div class="project-card skeleton" aria-hidden="true">
-            <div class="skel-line skel-short"></div>
-            <div class="skel-line skel-long"></div>
-            <div class="skel-line skel-mid"></div>
-          </div>
-          <div class="project-card skeleton" aria-hidden="true">
-            <div class="skel-line skel-short"></div>
-            <div class="skel-line skel-long"></div>
-            <div class="skel-line skel-mid"></div>
-          </div>
-          <div class="project-card project-card--ghost skeleton-ghost" aria-hidden="true">
-            <div class="ghost-inner">
-              <span class="ghost-label">View all on GitHub</span>
-              <span class="ghost-arrow" aria-hidden="true">→</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ─── Contact ────────────────────────────────────────── -->
-    <section class="section section-contact" id="contact" aria-labelledby="contact-heading">
-      <div class="container container-narrow" data-reveal>
-        <span class="eyebrow">Contact</span>
-        <h2 class="headline" id="contact-heading">Let's build something.</h2>
-        <p class="body-lg ink-muted">
-          I'm open to conversations about financial systems, data pipelines,
-          LLM applications, or Rust. If you have an interesting problem that
-          needs correctness and speed, I'd like to hear about it.
-        </p>
-        <div class="contact-actions">
-          <a href="mailto:napatsriz@gmail.com" class="btn btn-primary">
-            napatsriz@gmail.com
-          </a>
-          <a href="https://linkedin.com/in/napat-sri-ampun"
-             class="btn btn-secondary"
-             target="_blank"
-             rel="noopener noreferrer">
-            LinkedIn ↗
-          </a>
-          <a href="https://drive.google.com/file/d/1Bm0qC20AxjAYl0SgcZEq1VJxNTEhi0GL/view?usp=sharing"
-             class="btn btn-secondary"
-             target="_blank"
-             rel="noopener noreferrer">
-            Resume ↗
-          </a>
-        </div>
-      </div>
-    </section>
-
   </main>
 
-  <!-- ─── Footer ─────────────────────────────────────────── -->
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <span class="footer-brand">
-        <span class="brand-dot" aria-hidden="true">●</span>Dot8Pixels
-      </span>
-      <span class="footer-copy">© 2026 Napat Sri-ampun</span>
-      <nav class="footer-links" aria-label="Footer navigation">
-        <a href="https://github.com/Dot8Pixels" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="https://linkedin.com/in/napat-sri-ampun" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <a href="mailto:napatsriz@gmail.com">Email</a>
-      </nav>
-    </div>
+  <footer class="site-footer shell">
+    <a class="wordmark footer-mark" href="#top"><span class="wordmark-mark" aria-hidden="true">N</span><span>napat<span class="wordmark-dot">.</span></span></a>
+    <span>Built with curiosity in Thailand · <span id="year">2026</span></span>
+    <a href="#top" class="back-top">Back to top ↑</a>
   </footer>
 
-  <!-- ─── GitHub Repos Auto-loader ───────────────────────── -->
   <script>
-    (function () {
-      'use strict';
+    (() => {
+      const year = document.getElementById('year');
+      if (year) year.textContent = new Date().getFullYear();
 
-      const GITHUB_USER = 'Dot8Pixels';
-      // Skip the profile/meta repos — not real projects
-      const SKIP = new Set(['Dot8Pixels', 'snake-eating-github-contributions']);
-
-      // Infer a readable category tag from the repo name
-      function inferTag(name) {
-        if (/invest|finance|financi|investic/i.test(name)) return 'Finance';
-        if (/llm|ai|wiki|rag|gpt/i.test(name)) return 'LLM';
-        if (/rust/i.test(name)) return 'Rust';
-        if (/anomaly|detection|ml|data/i.test(name)) return 'ML';
-        if (/sidecar|container|docker|devcontainer/i.test(name)) return 'Architecture';
-        if (/debug|remote/i.test(name)) return 'DevTools';
-        if (/bot|line|liff|chat/i.test(name)) return 'Bot';
-        if (/advent|code|puzzle/i.test(name)) return 'Algorithms';
-        if (/pack|cargo|crate/i.test(name)) return 'Tooling';
-        if (/python|data.*science|bootcamp/i.test(name)) return 'Data';
-        return 'Project';
+      const revealItems = document.querySelectorAll('[data-reveal]');
+      if (!('IntersectionObserver' in window)) {
+        revealItems.forEach((item) => item.classList.add('is-visible'));
+        return;
       }
 
-      // Format pushed_at into "Apr 2026"
-      function formatDate(iso) {
-        return new Date(iso).toLocaleDateString('en-US', { month: 'short', year: 'numeric' });
-      }
-
-      function renderCard(repo) {
-        const tag = inferTag(repo.name);
-        const lang = repo.language || '—';
-        const desc = (repo.description || 'No description provided.').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-        const date = formatDate(repo.pushed_at);
-        return `
-          <a href="${repo.html_url}"
-             class="project-card"
-             target="_blank"
-             rel="noopener noreferrer"
-             aria-label="${repo.name.replace(/"/g, '&quot;')} — View on GitHub">
-            <div class="project-top">
-              <span class="project-tag">${tag}</span>
-              <span class="project-arrow" aria-hidden="true">↗</span>
-            </div>
-            <h3 class="card-title">${repo.name}</h3>
-            <p class="body-sm ink-muted">${desc}</p>
-            <div class="project-meta">
-              <div class="project-chips">
-                <span class="chip chip-xs">${lang}</span>
-              </div>
-              <span class="repo-date">${date}</span>
-            </div>
-          </a>`;
-      }
-
-      function renderGhost() {
-        return `
-          <a href="https://github.com/Dot8Pixels"
-             class="project-card project-card--ghost"
-             target="_blank"
-             rel="noopener noreferrer"
-             aria-label="View all projects on GitHub">
-            <div class="ghost-inner">
-              <span class="ghost-label">View all on GitHub</span>
-              <span class="ghost-arrow" aria-hidden="true">→</span>
-            </div>
-          </a>`;
-      }
-
-      async function loadRepos() {
-        const container = document.getElementById('github-repos');
-        if (!container) return;
-
-        try {
-          const res = await fetch(
-            `https://api.github.com/users/${GITHUB_USER}/repos?sort=pushed&per_page=30&type=public`,
-            { headers: { Accept: 'application/vnd.github.v3+json' } }
-          );
-
-          if (!res.ok) throw new Error(`GitHub API ${res.status}`);
-
-          const repos = await res.json();
-          const top5 = repos
-            .filter(r => !r.fork && !SKIP.has(r.name))
-            .slice(0, 5);
-
-          if (!top5.length) throw new Error('No repos returned');
-
-          container.innerHTML = top5.map(renderCard).join('') + renderGhost();
-        } catch {
-          // Silent fallback: keep static skeleton visible with a soft message
-          container.innerHTML = `
-            <p class="body-sm ink-muted" style="grid-column:1/-1;padding:var(--space-lg) 0">
-              Could not load live repositories — visit
-              <a href="https://github.com/Dot8Pixels" target="_blank" rel="noopener noreferrer"
-                 style="color:var(--color-primary)">github.com/Dot8Pixels</a> directly.
-            </p>`;
-        }
-      }
-
-      loadRepos();
-
-      // ─── Scroll reveal ─────────────────────────────────────
-      const revealObs = new IntersectionObserver(
-        entries => entries.forEach(e => {
-          if (e.isIntersecting) {
-            e.target.classList.add('is-visible');
-            revealObs.unobserve(e.target);
+      const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
           }
-        }),
-        { threshold: 0.1 }
-      );
-      document.querySelectorAll('[data-reveal]').forEach(el => revealObs.observe(el));
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -32px 0px' });
 
-      // ─── Nav: active section highlight + scrolled blur ─────
-      const topNav   = document.querySelector('.top-nav');
-      const sections = document.querySelectorAll('section[id]');
-      const navLinks = document.querySelectorAll('.nav-links a[href^="#"]');
-
-      const sectionSpy = new IntersectionObserver(
-        entries => entries.forEach(e => {
-          if (e.isIntersecting) {
-            navLinks.forEach(a =>
-              a.classList.toggle('is-active', a.getAttribute('href') === '#' + e.target.id)
-            );
-          }
-        }),
-        { rootMargin: '-30% 0px -60% 0px' }
-      );
-      sections.forEach(s => sectionSpy.observe(s));
-
-      window.addEventListener('scroll', () => {
-        topNav.classList.toggle('is-scrolled', window.scrollY > 40);
-      }, { passive: true });
-
-      // ─── Stat count-up ─────────────────────────────────────
-      function countUp(el) {
-        const target   = parseInt(el.dataset.count, 10);
-        const suffix   = el.dataset.countSuffix || '';
-        const duration = 900;
-        const t0       = performance.now();
-        function frame(now) {
-          const p = Math.min((now - t0) / duration, 1);
-          el.textContent = Math.floor((1 - Math.pow(1 - p, 3)) * target) + suffix;
-          if (p < 1) requestAnimationFrame(frame);
-        }
-        requestAnimationFrame(frame);
-      }
-      const countObs = new IntersectionObserver(
-        entries => entries.forEach(e => {
-          if (e.isIntersecting) { countUp(e.target); countObs.unobserve(e.target); }
-        }),
-        { threshold: 0.5 }
-      );
-      document.querySelectorAll('[data-count]').forEach(el => countObs.observe(el));
-
+      revealItems.forEach((item) => revealObserver.observe(item));
     })();
   </script>
-
 </body>
 </html>
