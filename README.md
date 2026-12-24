@@ -2,7 +2,7 @@
 
 <p align="center">
   <strong>Software developer · Thailand</strong><br />
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2800&pause=1100&color=315CE6&center=true&vCenter=true&width=560&lines=Evidence-led+investment+research.;Useful+tools+for+making+and+practicing+music.;I+learn+by+building+and+making+things+clear." alt="Evidence-led investment research · Useful tools for making and practicing music · I learn by building and making things clear" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2800&pause=1100&color=718B3C&center=true&vCenter=true&width=560&lines=Evidence-led+investment+research.;Useful+tools+for+making+and+practicing+music.;I+learn+by+building+and+making+things+clear." alt="Evidence-led investment research · Useful tools for making and practicing music · I learn by building and making things clear" />
 </p>
 
 Right now, I’m exploring **investment-research tools** and building **software for making and practicing music**. I care about useful tools, evidence you can trace, calculations you can reproduce, and making uncertainty clear rather than hiding it.

@@ -1,77 +1,66 @@
-# Dot8Pixels — Flat Editorial Design
+# Dot8Pixels — After-hours Atelier
 
-A personal, human-scale identity for Napat Sri-ampun. The design should feel curious and practical: more independent-maker notebook than corporate product landing page. Use flat color, strong typography, crisp rules, and a few purposeful motions. Avoid decoration that competes with the work.
+A personal portfolio that sits between a field notebook and a small creative studio. The identity connects the user's current interests—evidence-led investment research and music-making/practice tools—through a shared idea: follow a signal, understand it, make something useful from it.
 
-## Principles
+## Art direction
 
-- **Flat, not card-stacked:** no gradients, drop shadows, glass effects, or floating panels. Color blocks and hairline borders establish hierarchy.
-- **Warm and direct:** pair a soft paper-like canvas with deep green-black text and one confident blue accent. Coral and yellow are small supporting notes.
-- **Editorial rhythm:** use generous space, short copy, large expressive headings, and clear left alignment.
-- **Person before résumé:** show curiosity across finance, music, data, systems, and AI without presenting every learning repo as a professional achievement.
-- **Motion with meaning:** use subtle entrance, reveal, and hover motion to guide attention. Keep content readable without animation and honor reduced-motion preferences.
+- **Tone:** cinematic, curious, exacting, and quietly playful; not a SaaS landing page or a résumé template.
+- **Composition:** editorial asymmetry, oversized expressive type, thin instrument-like rules, and a custom signal visualization in the hero.
+- **Color:** ink-dark observatory surfaces, warm paper, chartreuse signal light, and copper as a secondary accent. Avoid purple/blue gradients.
+- **Depth:** subtle grain, layered dark surfaces, fine graph grids, and local glows only where the data visualization needs focus.
+- **Projects:** each project gets a purpose-built mini-illustration (fretboard, waveform, knowledge graph, publication signal), not a generic icon.
 
 ## Color tokens
 
 | Token | Value | Use |
 |---|---|---|
-| Canvas | `#f4f3ec` | Main page background |
-| Paper | `#fffef9` | Light surfaces and contrast |
-| Ink | `#17231e` | Primary text and dark section |
-| Muted | `#59665f` | Supporting text |
-| Line | `#cbd1c7` | Dividers and outlines |
-| Blue | `#315ce6` | Links, actions, emphasis |
-| Blue soft | `#dce4ff` | Project block |
-| Yellow | `#f1df63` | Small playful emphasis |
-| Coral | `#f2a58b` | Secondary emphasis |
-| Green | `#c9e5c4` | Project block |
+| Night | `#101510` | Hero, about section, footer |
+| Night raised | `#171e18` | Project surfaces |
+| Night soft | `#202a22` | Secondary dark surfaces |
+| Paper | `#eeecdf` | Main content canvas |
+| Paper bright | `#f7f5eb` | High-contrast text |
+| Muted | `#9da99c` | Supporting text on dark |
+| Muted dark | `#606b5e` | Supporting text on paper |
+| Chartreuse | `#c6f36a` | Primary action, signal, active state |
+| Copper | `#ee8c69` | Secondary warmth, waveform / marker accents |
+| Olive | `#70883d` | Large display emphasis on paper |
+| Sky | `#a9c5cf` | Knowledge graph and quiet data traces |
 
-Use solid fills only. Do not introduce shadows, gradients, or additional saturated accents.
+Use gradients only as restrained atmosphere behind an illustration; never use purple gradients or generic mesh backgrounds.
 
 ## Typography
 
-- **Body:** system sans-serif stack for speed and legibility.
-- **Display:** Georgia-compatible serif for selected italic phrases; use sparingly to add warmth.
-- **Scale:** oversized responsive hero title, compact uppercase eyebrow labels, comfortable body text, and short project descriptions.
-- **Voice:** plain, thoughtful, first-person language. Explain what a project does before naming its stack.
+- **Display:** Fraunces for expressive, human headlines and italic emphasis.
+- **Body:** DM Sans for clear, compact reading.
+- **Instrument labels:** DM Mono for microcopy, indices, chart labels, and metadata.
+- Load web fonts with `display=swap` and use system fallbacks. Headings should remain legible if the font request fails.
 
-## Shape and layout
+## Layout and interaction
 
-- Max content width: `1120px`; responsive side gutters.
-- Prefer square corners and simple rectangles. No pill-shaped cards or controls.
-- Keep project blocks in a clean two-column desktop grid and one-column mobile layout.
-- Use hairline borders for navigation and section breaks; use color blocks for emphasis.
-- Avoid decorative charts, repository counts, activity widgets, and timeline-style repository history in the profile.
+- Desktop content width: `1240px`, with fluid gutters.
+- Hero: asymmetric copy + original SVG data/sound study; stack the illustration below the copy on narrow screens.
+- Projects: twelve-column asymmetric grid; cards include hand-authored SVG/CSS artwork and clear descriptions. Stack to one column on mobile.
+- Navigation stays visible with a restrained translucent surface; scroll progress and active section cues are optional helpers, not decoration.
+- Links and buttons use clear focus states. Project cards are semantic links with no hover-only content.
 
-## Motion
+## Motion language
 
-- Hero content enters with a short upward fade and stagger.
-- The small process illustration gets one restrained entrance; its arrow has a slow, subtle nudge.
-- Project sections reveal once as they enter the viewport; hover states use small movement and color changes, never a large bounce.
-- Keep transitions around 180–650ms and use easing that settles quickly.
-- The page must remain fully visible and usable if JavaScript or `IntersectionObserver` is unavailable.
-- Under `prefers-reduced-motion: reduce`, remove nonessential animation and reveal all content immediately.
-
-## Profile README
-
-GitHub sanitizes page styles and scripts, so the profile README uses plain Markdown, one small externally hosted typewriter SVG, and direct project/contact links. Do not imitate the website with unsupported HTML/CSS or rely on multiple third-party stats widgets. Keep the introduction brief, show a small set of representative projects, and leave repository history and stale counts out.
+- Orchestrate the initial hero reveal with a short stagger; draw the chart line after the title settles.
+- Use slow, low-amplitude ambient motion on the signal, small hover shifts on projects, and one-time scroll reveals for later sections.
+- Keep motion in the 180–800ms range for transitions, with a few slower loops for waveform / signal artwork.
+- Never use a custom cursor, large parallax, or movement that obscures text.
+- Respect `prefers-reduced-motion`: stop ambient loops, disable scroll animation, and keep every section visible. Content must remain usable if JavaScript or `IntersectionObserver` is unavailable.
 
 ## Content priorities and privacy
 
-- Treat recent project activity as the strongest signal of current interests; weigh older learning repositories as background, not the headline.
-- Use private repositories only as context for broad interests and working values. Never name, link, quote, or reveal details from a private repository in public copy unless Napat explicitly asks.
-- Lead with the current themes of investment research and music-making/practice tools. Keep the public project list separate and order it from newest to older.
-- Describe the through-line as building useful software with traceable evidence, reproducible results, and clear uncertainty.
+- Recent meaningful activity is the strongest signal of current interests. Put current focus first; order the small public-work selection newest to older. Treat automation-only pushes as maintenance, not a change in personal direction.
+- Private repositories can inform broad interests and working values. Do not name, link, quote, or reveal their project details in public copy unless Napat explicitly asks.
+- The current public narrative emphasizes investment research, music tools, traceable evidence, reproducible results, and clear uncertainty.
+- Keep repository timelines, stale counts, trophies, activity widgets, and long technology inventories out of the profile.
 
-## Do
+## Quality bar
 
-- Lead with the real person and the recurring motivation behind the work.
-- Feature FretNote, Vocaline, Second Brain, and the financial heartbeat monitor as representative public projects, in recency order.
-- Describe projects in plain language and keep each description to one or two sentences.
-- Make external links, keyboard focus, mobile layouts, and reduced-motion behavior clear and usable.
-
-## Don’t
-
-- Don’t frame every experiment or course repository as shipped professional work.
-- Don’t claim unreleased platform support or experience not supported by the project itself.
-- Don’t add profile-view counts, stale repository totals, trophies, or activity timelines.
-- Don’t use gradients, shadows, glass, excessive badges, or animation that delays reading.
+- The first screen should immediately tell visitors who Napat is, what is absorbing attention now, and where to explore next.
+- Describe projects by the job they help someone do; explain the stack second.
+- Every animated graphic should reinforce the project's subject (sound, notes, connected knowledge, or data health).
+- Validate mobile layout, keyboard focus, contrast, internal anchors, reduced motion, and the no-JavaScript fallback before shipping.
